@@ -1,0 +1,2 @@
+# autonomu
+AGI johan
